@@ -1,99 +1,123 @@
- 
 ===================================
-AgriOS documentation
+AgriOS Documentation
 ===================================
 
- .. note::
+**AgriOS 1.0.0** - Open-source agritech platform for managing farm operations
 
-This project is under active development. The documentation is updated frequently; if you find something missing or unclear, please open an issue or contribute a fix.
+AgriOS helps agricultural businesses manage relationships with smallholder farmers, track production from plot to market, and streamline operations with integrated digital tools.
 
-Welcome to the official AgriOS documentation
-============================================
+.. note::
 
-AgriOS is an open-source platform designed to help farms and agribusinesses manage operations across production, inventory, sales, purchasing, accounting, and more. 
+   This documentation is for AgriOS 1.0.0, built on Odoo 18 Community Edition.
 
-Whether you are a farmer looking to streamline daily operations, an integrator deploying AgriOS for customers, or a developer extending the system, this documentation is organized to get you productive quickly.
+Quick Links
+===========
 
-Who this documentation is for
-============================================
+- **New to AgriOS?** Start with :doc:`about/overview`
+- **Setting up?** See :doc:`installation/index`
+- **End user?** Read :doc:`user/getting_started`
+- **Developer?** Check :doc:`developer/index`
+- **Want to contribute?** See :doc:`contributing/index`
 
-- Farmers and business users: step-by-step guides for common tasks and workflows.
-- System administrators: deployment, hosting and database management guidance.
-- Developers and module authors: design overview, development practices, and integration guidance.
-- Partners and contributors: information about partnerships, distribution, and contribution processes.
-
-Overview
-============================================
-
-This documentation is broken down in five main sections:
-
-- User Guide
-- Implementer Guide
-- Database Management
-- Developer Guide
-- Partners
-- Other
-
+Documentation Sections
+======================
 
 .. toctree::
    :hidden:
-   :maxdepth: 3
+   :maxdepth: 2
+   :caption: About
+
+   about/index
+
+.. toctree::
+   :hidden:
+   :maxdepth: 2
    :caption: User Guide
 
-   user/introduction
-   user/farmers
-   user/sales
-   user/purchase
-   user/inventory
-   user/accounting
-   user/manufacturing
-   user/user_faq
+   user/index
 
 .. toctree::
    :hidden:
-   :maxdepth: 3
+   :maxdepth: 2
+   :caption: Installation
+
+   installation/index
+
+.. toctree::
+   :hidden:
+   :maxdepth: 2
    :caption: Implementer Guide
 
-   implementer/implementation_guide
-   implementer/roles_responsibilities
+   implementer/index
 
 .. toctree::
    :hidden:
-   :maxdepth: 3
-   :caption: Database Management
-
-   database/installation
-   database/hosting
-   database/version
-
-.. toctree::
-   :hidden:
-   :maxdepth: 3
+   :maxdepth: 2
    :caption: Developer Guide
 
-   developer/overview
-   developer/odoo
-   developer/repository_structure
-   developer/agrios_modules
-   developer/agrios_models
-   developer/agrios_naming
-   developer/dev_faq
+   developer/index
 
 .. toctree::
    :hidden:
-   :maxdepth: 3
+   :maxdepth: 2
+   :caption: Contributing
+
+   contributing/index
+
+.. toctree::
+   :hidden:
+   :maxdepth: 2
    :caption: Partners
 
-   partner/advance_insight
-   partner/small_foundation
+   partner/index
 
 .. toctree::
    :hidden:
-   :maxdepth: 3
-   :caption: Other
+   :maxdepth: 2
+   :caption: Releases
 
-   other/changelog
-   other/roadmap
-   
+   releases/index
 
+**About AgriOS**
+   Learn what AgriOS is, who it serves, and its technical architecture.
+   :doc:`about/index`
 
+**User Guide**
+   Guides for end users: farmers, field officers, and administrative staff.
+   :doc:`user/index`
+
+**Installation**
+   Deploy AgriOS via managed hosting, self-hosted, or Docker.
+   :doc:`installation/index`
+
+**Implementer Guide**
+   Methodology for partners implementing AgriOS for clients.
+   :doc:`implementer/index`
+
+**Developer Guide**
+   Technical documentation for extending and contributing to AgriOS.
+   :doc:`developer/index`
+
+**Contributing**
+   How to contribute code, documentation, and feedback.
+   :doc:`contributing/index`
+
+**Partners**
+   Organizations behind AgriOS development.
+   :doc:`partner/index`
+
+**Releases**
+   Changelog and roadmap.
+   :doc:`releases/index`
+
+License
+=======
+
+AgriOS is open-source software released under the `LGPLv3 license <https://www.gnu.org/licenses/lgpl-3.0.en.html>`_.
+
+Links
+=====
+
+- `GitHub Repository <https://github.com/advanceinsight/AgriOS>`_
+- `Advance Insight <https://advanceinsight.io>`_
+- `Report an Issue <https://github.com/advanceinsight/AgriOS/issues>`_
