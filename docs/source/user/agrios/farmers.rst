@@ -3,10 +3,6 @@ Farmer Management
 
 The Farmer module (``agrios_farmer``) is a core component of AgriOS that manages farmer identities, profiles, group memberships, and interactions. This module serves as the central point for all farmer-related data within the system.
 
-.. contents::
-   :local:
-   :depth: 2
-
 Overview
 --------
 

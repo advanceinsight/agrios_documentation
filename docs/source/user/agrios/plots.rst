@@ -3,10 +3,6 @@ Plot Management
 
 The Plot module (``agrios_plot``) manages agricultural land parcels, their locations, boundaries, and associated crop information. This module enables tracking of all farming activities tied to specific geographic areas.
 
-.. contents::
-   :local:
-   :depth: 2
-
 Overview
 --------
 

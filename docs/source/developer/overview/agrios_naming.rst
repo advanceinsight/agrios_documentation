@@ -13,10 +13,6 @@ This page defines the naming conventions used across AgriOS for:
 The goal is to make the codebase **consistent, searchable, and upgrade-safe** as it grows
 across countries, commodities, and partners.
 
-.. contents::
-   :local:
-   :depth: 2
-
 --------------------------
 1. Modules
 --------------------------

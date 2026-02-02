@@ -3,10 +3,6 @@ Trade Management
 
 The Trade module (``agrios_trade``) manages agricultural commerce including contracts, deliveries, volumes, and pricing. This module supports the full trade lifecycle from purchase agreements to final settlement.
 
-.. contents::
-   :local:
-   :depth: 2
-
 Overview
 --------
 

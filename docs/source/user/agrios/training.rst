@@ -3,10 +3,6 @@ Training Management
 
 The Training module (``agrios_training``) manages capacity-building programs, training sessions, and farmer participation. This module tracks training delivery, attendance, and outcomes to support agricultural extension and knowledge transfer.
 
-.. contents::
-   :local:
-   :depth: 2
-
 Overview
 --------
 

@@ -6,10 +6,6 @@ This page describes the *core* AgriOS domain models and how they relate to each 
 It’s written for developers who need to understand **where business data lives**, **how it connects**,
 and **where to extend** the system safely.
 
-.. contents::
-   :local:
-   :depth: 2
-
 -----------------------------
 1. Domain Model Mental Model
 -----------------------------

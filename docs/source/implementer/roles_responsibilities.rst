@@ -13,10 +13,6 @@ AgriOS is designed to support multiple stakeholders across the agricultural
 ecosystem, but *not all stakeholders are system users*.
 Clear role definition is essential for successful deployment.
 
-.. contents::
-   :local:
-   :depth: 2
-
 ----------------------------------
 1. Why Roles Matter in AgriOS
 ----------------------------------
